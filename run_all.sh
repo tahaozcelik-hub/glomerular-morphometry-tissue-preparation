@@ -51,6 +51,7 @@ python section_tables.py
 python paired_analysis.py --input pred_glomerulus_morphometry.csv --tag _pred7 --cortex_only --no_vertex_cov \
   --paired 66999,67026,67112,67347,67548,68304,68555
 python paired_analysis.py --input glomerulus_morphometry.csv --tag _manual4_cortex --cortex_only
+python section_thickness.py
 python cohort_analysis.py
 python fm/probe.py results/pred_glomerulus_morphometry.csv $W/emb/pred _raw $MODELS_FM
 python fm/probe.py results/pred_glomerulus_morphometry.csv $W/emb/prednorm _reinhard $MODELS_FM

@@ -1,10 +1,10 @@
-# Tissue preparation and AI-based glomerular morphometry
+# Glomerular size, density and histological appearance in paired frozen and paraffin kidney sections
 
 Code, trained models and per-glomerulus measurements for:
 
-> Çalı Özçelik KN, Özçelik STA, Timurkaan S. *Effect of tissue preparation on artificial intelligence–based glomerular morphometry: paired frozen and paraffin sections of human kidneys.* (submitted)
+> Çalı Özçelik KN, Özçelik STA, Timurkaan S. *Glomerular size, density and histological appearance in paired frozen and paraffin sections of human kidneys.* Manuscript, 2026.
 
-The study measures every glomerulus in PAS-stained whole-slide images of human kidneys from the Human BioMolecular Atlas Program (HuBMAP). Seven kidneys contributed both a fresh-frozen and a formalin-fixed paraffin-embedded (FFPE) section, and 35 donors formed a frozen-section cohort with clinical data.
+The study asks how tissue preparation changes the measured size, density and histological appearance of glomeruli. Every glomerulus was measured in PAS-stained whole-slide images of human kidneys from the Human BioMolecular Atlas Program (HuBMAP). Seven kidneys contributed both a fresh-frozen and a formalin-fixed paraffin-embedded (FFPE) section, and 35 donors formed a frozen-section cohort with clinical data.
 
 ## Contents
 
@@ -16,6 +16,7 @@ The study measures every glomerulus in PAS-stained whole-slide images of human k
 | `fm/` | Encoder embeddings, sclerosis classifier, preparation and donor probes, embedding alignment |
 | `clinical_metrics.py`, `section_tables.py` | Section metrics (MGV, density, cortex area), donor and paired tables |
 | `paired_analysis.py` | Mixed models and exact paired tests of the preparation effect |
+| `section_thickness.py` | Largest bias that section thickness could add to the comparison (overprojection) |
 | `cohort_analysis.py` | Clinical associations in the frozen cohort |
 | `nuclear_ruler.py`, `seg/scale_check.py` | Nuclear-size check of the stated pixel size |
 | `hubmap_provenance.py` | HuBMAP metadata: tissue blocks, scanners and donor links |
@@ -53,6 +54,7 @@ python seg/infer.py                     # out-of-fold and ensemble segmentation
 python seg/validate.py                  # agreement with manual outlines, per-glomerulus morphometry
 python paired_analysis.py --input pred_glomerulus_morphometry.csv --tag _pred7 --cortex_only --no_vertex_cov \
   --paired 66999,67026,67112,67347,67548,68304,68555
+python section_thickness.py             # section-thickness bias, uses results/ only
 python cohort_analysis.py
 ```
 
@@ -72,7 +74,8 @@ Main files in `results/`:
 - `clinical_metrics_pred.csv`, `cohort_donors.csv`: section-level and donor-level metrics
 - `seg_validation_*.csv`, `xprep_*.csv`, `cortex_oof.csv`: segmentation accuracy
 - `paired_*.csv`, `mixed_model_results_*.csv`, `cohort_models.csv`, `table*.csv`: statistics
-- `fm_*.csv`, `sclerosis_cv_models.csv`: foundation-model analyses
+- `section_thickness_bias.csv`: excess (%) of a 10-µm section over a 2–5-µm section
+- `fm_*.csv`, `sclerosis_cv_models.csv`: image-encoder analyses and the sclerosis classifier
 - `histology_review.csv`, `histology_review_summary.csv`: blinded review of 128 glomeruli
 
 Areas are in µm², volumes in µm³ and densities in glomeruli per mm² of cortex. `prep` is `fresh_frozen` or `FFPE`.
