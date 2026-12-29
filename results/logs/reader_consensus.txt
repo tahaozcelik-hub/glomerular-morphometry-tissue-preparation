@@ -1,0 +1,79 @@
+answered 174 of 176 | missing category 2 | outlines 61 61 of 64
+seconds per case: median 14, IQR 10-47, under 3 s: 0; session 133 min
+
+ prep       FFPE  frozen
+evaluable              
+-             1       1
+full         73      41
+no            0       7
+partial       6      31 
+ repeat agreement 0.69, kappa 0.34, AC1 0.59 (n=16)
+
+ prep       FFPE  frozen
+category               
+-             2       0
+global        2       2
+ischaemic    12      15
+na            0       7
+normal       63      53
+segmental     1       3 
+ repeat agreement 0.75, kappa 0.62, AC1 0.70 (n=16)
+
+ prep      FFPE  frozen
+artefact              
+-            3       2
+blur         1      20
+ice          1      12
+none        72      40
+tear         3       6 
+ repeat agreement 0.75, kappa 0.48, AC1 0.70 (n=16)
+
+ prep        FFPE  frozen
+confidence              
+-              1       1
+1              0       8
+2             11      29
+3             68      42 
+ repeat agreement 0.75, kappa 0.58, AC1 0.64 (n=16)
+
+not fully evaluable: frozen 0.47, FFPE 0.08, donors higher in frozen 8, lower 0, P 0.008
+any lesion: frozen 0.25, FFPE 0.19, donors higher in frozen 4, lower 2, P 0.438
+category normal: frozen 0.66, FFPE 0.79, donors higher in frozen 1, lower 7, P 0.086
+category ischaemic: frozen 0.19, FFPE 0.15, donors higher in frozen 4, lower 2, P 0.656
+category segmental: frozen 0.04, FFPE 0.01, donors higher in frozen 2, lower 1, P 0.750
+category na: frozen 0.09, FFPE 0.00, donors higher in frozen 3, lower 0, P 0.250
+category global: frozen 0.03, FFPE 0.03, donors higher in frozen 1, lower 1, P 1.000
+any artefact: frozen 0.47, FFPE 0.06, donors higher in frozen 8, lower 0, P 0.008
+artefact tear: frozen 0.07, FFPE 0.04, donors higher in frozen 2, lower 1, P 0.750
+artefact ice: frozen 0.15, FFPE 0.01, donors higher in frozen 5, lower 1, P 0.094
+artefact blur: frozen 0.25, FFPE 0.01, donors higher in frozen 6, lower 0, P 0.031
+
+capsule vs reference: IoU median 0.90 (min 0.76), area +8.5% (SD 5.7%) {'FFPE': 0.91, 'frozen': 0.89} {'FFPE': np.float64(7.9), 'frozen': np.float64(9.1)}
+tuft not smaller than capsule: 0
+ref: FFPE vs frozen -6.6% in 8 donors, smaller in 5, P 0.508
+capsule: FFPE vs frozen -7.9% in 8 donors, smaller in 4, P 0.406
+tuft: FFPE vs frozen -5.9% in 8 donors, smaller in 4, P 0.617
+space: FFPE vs frozen -11.4% in 8 donors, smaller in 5, P 0.242
+tuft fraction: frozen 0.65, FFPE 0.67, P 0.453
+prep     FFPE  frozen
+donor                
+66999    0.58    0.72
+67026    0.66    0.61
+67112    0.71    0.64
+67347    0.70    0.69
+67548    0.67    0.64
+68304    0.68    0.69
+68555    0.65    0.57
+VAN0034  0.71    0.62
+lesion among fully evaluable: frozen 0.27, FFPE 0.17, P 0.344 (8 donors)
+per-donor not fully evaluable
+ prep     FFPE  frozen
+donor                
+66999     0.1     0.4
+67026     0.1     0.3
+67112     0.2     0.4
+67347     0.0     0.8
+67548     0.0     0.3
+68304     0.0     0.7
+68555     0.1     0.5
+VAN0034   0.1     0.4

@@ -1,0 +1,32 @@
+sections per model {'FFPE-only': 30, 'frozen-only': 30, 'mixed': 30}
+                   recall precision     f1 err_n_pct err_density_pct err_area_pct err_mgv_pct matched_area_ratio missed_area_ratio
+                     mean      mean   mean      mean            mean         mean        mean               mean              mean
+model       prep                                                                                                                  
+FFPE-only   FFPE    0.982     0.945  0.963     3.956           3.956       -0.425      -0.613              1.015             0.493
+            frozen  0.767     0.914  0.821   -16.653         -16.653       -4.687      -6.382              0.942             0.772
+frozen-only FFPE    0.971     0.944  0.957     2.878           2.878        1.300       1.989              1.026             0.453
+            frozen  0.953     0.920  0.933     3.595           3.595       -0.854      -1.129              1.004             0.557
+mixed       FFPE    0.988     0.939  0.962     5.257           5.257       -0.629      -0.903              1.018             0.402
+            frozen  0.955     0.927  0.938     3.097           3.097       -0.959      -1.285              1.001             0.607
+                   recall             err_n_pct               err_area_pct               err_mgv_pct              
+                   median   min   max    median    min    max       median    min    max      median    min    max
+model       prep                                                                                                  
+FFPE-only   FFPE     0.98  0.97  1.00      4.04   1.21   8.97        -1.15  -2.98   4.10       -1.72  -4.44   6.21
+            frozen   0.79  0.37  0.98    -13.36 -58.86   4.31        -4.42 -23.05  26.93       -6.56 -31.33  43.01
+frozen-only FFPE     0.97  0.94  0.99      3.62  -1.67   6.25         0.84  -2.76   6.65        1.26  -4.11  10.14
+            frozen   0.98  0.65  1.00      4.60 -30.29   9.80        -2.51  -5.77  19.45       -3.75  -8.53  30.56
+mixed       FFPE     0.99  0.97  1.00      4.35   1.73  12.12        -2.24  -3.92   4.80       -3.35  -5.82   7.28
+            frozen   0.98  0.66  1.00      5.57 -29.14   7.91        -1.91  -6.60  19.31       -2.85  -9.74  30.33
+       outlines   metric  donors  effect      lo      hi      p
+0     FFPE-only  density       8  51.961  22.115  89.101  0.008
+1     FFPE-only     area       8  -3.788 -13.960   7.587  0.453
+2     FFPE-only      mgv       8  -5.627 -20.191  11.594  0.453
+3   frozen-only  density       8  18.598   5.298  33.578  0.031
+4   frozen-only     area       8  -7.107 -12.324  -1.581  0.031
+5   frozen-only      mgv       8 -10.469 -17.903  -2.362  0.031
+6         mixed  density       8  21.384   7.675  36.837  0.023
+7         mixed     area       8  -8.849 -13.758  -3.661  0.023
+8         mixed      mgv       8 -12.976 -19.910  -5.441  0.023
+9        manual  density       8  22.146   7.821  38.375  0.016
+10       manual     area       8 -10.983 -15.507  -6.217  0.016
+11       manual      mgv       8 -16.014 -22.334  -9.179  0.016

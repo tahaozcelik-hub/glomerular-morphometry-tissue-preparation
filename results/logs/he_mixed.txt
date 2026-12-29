@@ -1,0 +1,91 @@
+{'px': 0.5, 'roi': 'HE_I_1_S_1_ROI_1', 'n_man': 8, 'n_pred': 9, 'tp': 8, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(367827.75), 'a_pred': np.float64(357186.3126911521)}
+{'px': 0.5, 'roi': 'HE_I_1_S_1_ROI_2', 'n_man': 10, 'n_pred': 11, 'tp': 10, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(388833.625), 'a_pred': np.float64(387758.1753979176)}
+{'px': 0.5, 'roi': 'HE_I_1_S_1_ROI_3', 'n_man': 4, 'n_pred': 4, 'tp': 4, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(156524.875), 'a_pred': np.float64(152363.40201729536)}
+{'px': 0.5, 'roi': 'HE_I_1_S_1_ROI_4', 'n_man': 0, 'n_pred': 0, 'tp': 0, 'n_scl': 0, 'tp_scl': 0, 'a_man': 0, 'a_pred': 0}
+{'px': 0.5, 'roi': 'HE_I_1_S_2_ROI_1', 'n_man': 18, 'n_pred': 6, 'tp': 5, 'n_scl': 11, 'tp_scl': 0, 'a_man': np.float64(343035.625), 'a_pred': np.float64(269983.54957693815)}
+{'px': 0.5, 'roi': 'HE_I_1_S_2_ROI_2', 'n_man': 12, 'n_pred': 9, 'tp': 9, 'n_scl': 1, 'tp_scl': 0, 'a_man': np.float64(388569.25), 'a_pred': np.float64(339052.3895574212)}
+{'px': 0.5, 'roi': 'HE_I_1_S_2_ROI_3', 'n_man': 13, 'n_pred': 12, 'tp': 11, 'n_scl': 2, 'tp_scl': 0, 'a_man': np.float64(537378.75), 'a_pred': np.float64(443931.41974693537)}
+{'px': 0.5, 'roi': 'HE_I_1_S_2_ROI_4', 'n_man': 17, 'n_pred': 6, 'tp': 6, 'n_scl': 11, 'tp_scl': 0, 'a_man': np.float64(239719.375), 'a_pred': np.float64(212008.9127970785)}
+{'px': 0.5, 'roi': 'HE_I_1_S_3_ROI_1', 'n_man': 9, 'n_pred': 6, 'tp': 5, 'n_scl': 4, 'tp_scl': 0, 'a_man': np.float64(296221.375), 'a_pred': np.float64(255994.51337116957)}
+{'px': 0.5, 'roi': 'HE_I_1_S_3_ROI_2', 'n_man': 13, 'n_pred': 12, 'tp': 9, 'n_scl': 2, 'tp_scl': 0, 'a_man': np.float64(539158.0), 'a_pred': np.float64(478200.3001420796)}
+{'px': 0.5, 'roi': 'HE_I_1_S_3_ROI_3', 'n_man': 20, 'n_pred': 12, 'tp': 12, 'n_scl': 7, 'tp_scl': 0, 'a_man': np.float64(679406.375), 'a_pred': np.float64(590639.9971807152)}
+{'px': 0.5, 'roi': 'HE_I_1_S_4_ROI_1', 'n_man': 9, 'n_pred': 9, 'tp': 8, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(222489.0), 'a_pred': np.float64(216469.04332257062)}
+{'px': 0.5, 'roi': 'HE_I_1_S_4_ROI_2', 'n_man': 5, 'n_pred': 5, 'tp': 5, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(122198.75), 'a_pred': np.float64(105615.46783137321)}
+{'px': 0.5, 'roi': 'HE_I_1_S_4_ROI_3', 'n_man': 9, 'n_pred': 10, 'tp': 9, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(225849.5), 'a_pred': np.float64(212180.9886790663)}
+{'px': 0.5, 'roi': 'HE_I_1_S_4_ROI_4', 'n_man': 13, 'n_pred': 13, 'tp': 13, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(343639.375), 'a_pred': np.float64(320020.66257436574)}
+{'px': 0.5, 'roi': 'HE_I_1_S_4_ROI_5', 'n_man': 8, 'n_pred': 7, 'tp': 6, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(191768.0), 'a_pred': np.float64(162940.16130296886)}
+{'px': 0.5, 'roi': 'HE_I_2_S_1_ROI_1', 'n_man': 5, 'n_pred': 5, 'tp': 5, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(185013.125), 'a_pred': np.float64(171572.03881062567)}
+{'px': 0.5, 'roi': 'HE_I_2_S_1_ROI_2', 'n_man': 7, 'n_pred': 7, 'tp': 6, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(211650.5), 'a_pred': np.float64(198706.2305603847)}
+{'px': 0.5, 'roi': 'HE_I_2_S_1_ROI_3', 'n_man': 7, 'n_pred': 7, 'tp': 7, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(278100.75), 'a_pred': np.float64(246992.52356375754)}
+{'px': 0.5, 'roi': 'HE_I_2_S_2_ROI_1', 'n_man': 8, 'n_pred': 8, 'tp': 8, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(211678.75), 'a_pred': np.float64(180992.70874787867)}
+{'px': 0.5, 'roi': 'HE_I_2_S_2_ROI_2', 'n_man': 25, 'n_pred': 24, 'tp': 22, 'n_scl': 2, 'tp_scl': 0, 'a_man': np.float64(635894.125), 'a_pred': np.float64(590114.9955463186)}
+{'px': 0.5, 'roi': 'HE_I_2_S_2_ROI_3', 'n_man': 18, 'n_pred': 20, 'tp': 18, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(400035.75), 'a_pred': np.float64(382338.9897243008)}
+{'px': 0.5, 'roi': 'HE_I_2_S_2_ROI_4', 'n_man': 19, 'n_pred': 14, 'tp': 13, 'n_scl': 4, 'tp_scl': 0, 'a_man': np.float64(401300.25), 'a_pred': np.float64(370482.70808172226)}
+{'px': 0.5, 'roi': 'HE_I_2_S_3_ROI_3', 'n_man': 2, 'n_pred': 2, 'tp': 2, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(86499.75), 'a_pred': np.float64(74830.08607512712)}
+{'px': 0.5, 'roi': 'HE_I_2_S_4_ROI_1', 'n_man': 38, 'n_pred': 2, 'tp': 2, 'n_scl': 36, 'tp_scl': 0, 'a_man': np.float64(21308.625), 'a_pred': np.float64(19543.25389546156)}
+{'px': 0.5, 'roi': 'HE_I_2_S_4_ROI_2', 'n_man': 13, 'n_pred': 10, 'tp': 10, 'n_scl': 2, 'tp_scl': 0, 'a_man': np.float64(116884.25), 'a_pred': np.float64(114320.91754584387)}
+{'px': 0.5, 'roi': 'HE_I_2_S_4_ROI_3', 'n_man': 23, 'n_pred': 18, 'tp': 17, 'n_scl': 5, 'tp_scl': 0, 'a_man': np.float64(225314.625), 'a_pred': np.float64(201551.5439420715)}
+{'px': 0.5, 'roi': 'HE_I_2_S_4_ROI_4', 'n_man': 26, 'n_pred': 13, 'tp': 11, 'n_scl': 14, 'tp_scl': 0, 'a_man': np.float64(148823.5), 'a_pred': np.float64(137938.88920407556)}
+{'px': 0.5, 'roi': 'HE_I_2_S_4_ROI_5', 'n_man': 33, 'n_pred': 17, 'tp': 14, 'n_scl': 17, 'tp_scl': 0, 'a_man': np.float64(252573.5), 'a_pred': np.float64(205153.40163104888)}
+{'px': 0.5, 'roi': 'HE_I_2_S_4_ROI_6', 'n_man': 19, 'n_pred': 11, 'tp': 11, 'n_scl': 8, 'tp_scl': 0, 'a_man': np.float64(186187.0), 'a_pred': np.float64(163852.81940536946)}
+{'px': 0.5, 'roi': 'HE_I_2_S_5_ROI_1', 'n_man': 36, 'n_pred': 7, 'tp': 6, 'n_scl': 25, 'tp_scl': 0, 'a_man': np.float64(75623.125), 'a_pred': np.float64(66508.49515438825)}
+{'px': 0.5, 'roi': 'HE_I_2_S_5_ROI_2', 'n_man': 8, 'n_pred': 4, 'tp': 4, 'n_scl': 3, 'tp_scl': 0, 'a_man': np.float64(78114.125), 'a_pred': np.float64(71145.21083629131)}
+{'px': 0.5, 'roi': 'HE_I_2_S_5_ROI_3', 'n_man': 17, 'n_pred': 9, 'tp': 8, 'n_scl': 7, 'tp_scl': 0, 'a_man': np.float64(151645.5), 'a_pred': np.float64(121711.21175761148)}
+{'px': 0.5, 'roi': 'HE_I_2_S_5_ROI_4', 'n_man': 29, 'n_pred': 5, 'tp': 4, 'n_scl': 25, 'tp_scl': 0, 'a_man': np.float64(77108.125), 'a_pred': np.float64(68612.74797473848)}
+{'px': 0.5, 'roi': 'HE_I_2_S_5_ROI_5', 'n_man': 25, 'n_pred': 3, 'tp': 3, 'n_scl': 20, 'tp_scl': 0, 'a_man': np.float64(79425.125), 'a_pred': np.float64(67540.74575847387)}
+{'px': 0.5, 'roi': 'HE_I_2_S_5_ROI_6', 'n_man': 16, 'n_pred': 12, 'tp': 12, 'n_scl': 4, 'tp_scl': 0, 'a_man': np.float64(224490.125), 'a_pred': np.float64(199062.51372145116)}
+{'px': 0.5, 'roi': 'HE_I_3_S_1_ROI_1', 'n_man': 4, 'n_pred': 4, 'tp': 4, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(116839.875), 'a_pred': np.float64(110632.5089962855)}
+{'px': 0.5, 'roi': 'HE_I_3_S_1_ROI_2', 'n_man': 6, 'n_pred': 4, 'tp': 4, 'n_scl': 1, 'tp_scl': 0, 'a_man': np.float64(91392.25), 'a_pred': np.float64(89255.49524176121)}
+{'px': 0.5, 'roi': 'HE_I_3_S_1_ROI_3', 'n_man': 7, 'n_pred': 4, 'tp': 4, 'n_scl': 3, 'tp_scl': 0, 'a_man': np.float64(86400.0), 'a_pred': np.float64(81400.12562927604)}
+{'px': 0.5, 'roi': 'HE_I_3_S_1_ROI_4', 'n_man': 7, 'n_pred': 3, 'tp': 3, 'n_scl': 4, 'tp_scl': 0, 'a_man': np.float64(63613.375), 'a_pred': np.float64(63471.6025262624)}
+{'px': 0.5, 'roi': 'HE_I_3_S_2_ROI_1', 'n_man': 5, 'n_pred': 5, 'tp': 5, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(97070.625), 'a_pred': np.float64(82590.03333352506)}
+{'px': 0.5, 'roi': 'HE_I_3_S_2_ROI_2', 'n_man': 9, 'n_pred': 9, 'tp': 9, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(215205.125), 'a_pred': np.float64(196406.54526527599)}
+{'px': 0.5, 'roi': 'HE_I_3_S_2_ROI_3', 'n_man': 6, 'n_pred': 6, 'tp': 6, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(143115.625), 'a_pred': np.float64(141469.8977798298)}
+{'px': 0.5, 'roi': 'HE_I_3_S_2_ROI_4', 'n_man': 12, 'n_pred': 10, 'tp': 10, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(173783.125), 'a_pred': np.float64(166082.74088858068)}
+{'px': 0.5, 'roi': 'HE_I_3_S_3_ROI_1', 'n_man': 3, 'n_pred': 3, 'tp': 3, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(84711.0), 'a_pred': np.float64(77292.20378630608)}
+{'px': 0.5, 'roi': 'HE_I_3_S_3_ROI_2', 'n_man': 5, 'n_pred': 5, 'tp': 5, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(95061.25), 'a_pred': np.float64(89484.52555761486)}
+{'px': 0.5, 'roi': 'HE_I_3_S_3_ROI_3', 'n_man': 5, 'n_pred': 5, 'tp': 5, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(150396.75), 'a_pred': np.float64(146607.01625175774)}
+{'px': 0.5, 'roi': 'HE_I_3_S_4_ROI_1', 'n_man': 0, 'n_pred': 0, 'tp': 0, 'n_scl': 0, 'tp_scl': 0, 'a_man': 0, 'a_pred': 0}
+{'px': 0.5, 'roi': 'HE_I_3_S_4_ROI_2', 'n_man': 7, 'n_pred': 5, 'tp': 5, 'n_scl': 2, 'tp_scl': 0, 'a_man': np.float64(99737.5), 'a_pred': np.float64(87468.93562683463)}
+{'px': 0.5, 'roi': 'HE_I_3_S_4_ROI_3', 'n_man': 9, 'n_pred': 9, 'tp': 8, 'n_scl': 1, 'tp_scl': 0, 'a_man': np.float64(178602.875), 'a_pred': np.float64(153295.81435103714)}
+{'px': 0.5, 'roi': 'HE_I_3_S_4_ROI_4', 'n_man': 5, 'n_pred': 5, 'tp': 5, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(106505.375), 'a_pred': np.float64(101153.61228995025)}
+{'px': 0.5, 'roi': 'HE_I_3_S_5_ROI_1', 'n_man': 14, 'n_pred': 14, 'tp': 14, 'n_scl': 0, 'tp_scl': 0, 'a_man': np.float64(577523.25), 'a_pred': np.float64(507901.068762213)}
+{'px': 0.5, 'roi': 'HE_I_3_S_5_ROI_2', 'n_man': 0, 'n_pred': 0, 'tp': 0, 'n_scl': 0, 'tp_scl': 0, 'a_man': 0, 'a_pred': 0}
+        n_man   tp  n_scl  tp_scl  recall_sclerosed  recall_normal
+centre                                                            
+HE_I_1    168  120     38       0               0.0           0.92
+HE_I_2    374  183    172       0               0.0           0.91
+HE_I_3    104   90     11       0               0.0           0.97
+all       646  393    221       0               0.0           0.92
+     n_man  n_pred   tp  recall  precision  count_err  area_err_matched
+px                                                                     
+0.4    646     405  382    0.59       0.94     -37.31             -7.05
+0.5    646     420  393    0.61       0.94     -34.98             -9.84
+0.6    646     439  387    0.60       0.88     -32.04            -12.67
+            n_man  n_pred   tp  recall  precision  count_err  area_err_matched
+px  centre                                                                    
+0.4 HE_I_1    168     132  122    0.73       0.92     -21.43             -7.36
+    HE_I_2    374     186  174    0.47       0.94     -50.27             -7.65
+    HE_I_3    104      87   86    0.83       0.99     -16.35             -5.28
+0.5 HE_I_1    168     131  120    0.71       0.92     -22.02            -10.67
+    HE_I_2    374     198  183    0.49       0.92     -47.06             -9.75
+    HE_I_3    104      91   90    0.87       0.99     -12.50             -8.13
+0.6 HE_I_1    168     140  111    0.66       0.79     -16.67            -14.07
+    HE_I_2    374     207  186    0.50       0.90     -44.65            -12.21
+    HE_I_3    104      92   90    0.87       0.98     -11.54            -10.84
+            n_man  n_pred  tp  recall  precision  count_err  area_err_matched
+slide                                                                        
+HE_I_1_S_1     22      24  22    1.00       0.92       9.09             -1.74
+HE_I_1_S_2     60      33  31    0.52       0.94     -45.00            -16.15
+HE_I_1_S_3     42      30  26    0.62       0.87     -28.57            -12.54
+HE_I_1_S_4     44      44  41    0.93       0.93       0.00             -8.02
+HE_I_2_S_1     19      19  18    0.95       0.95       0.00             -8.52
+HE_I_2_S_2     70      66  61    0.87       0.92      -5.71             -7.58
+HE_I_2_S_3      2       2   2    1.00       1.00       0.00            -13.49
+HE_I_2_S_4    152      71  65    0.43       0.92     -53.29            -11.43
+HE_I_2_S_5    131      40  37    0.28       0.92     -69.47            -13.38
+HE_I_3_S_1     24      15  15    0.62       1.00     -37.50             -3.76
+HE_I_3_S_2     32      30  30    0.94       1.00      -6.25             -6.77
+HE_I_3_S_3     13      13  13    1.00       1.00       0.00             -5.08
+HE_I_3_S_4     21      19  18    0.86       0.95      -9.52            -11.15
+HE_I_3_S_5     14      14  14    1.00       1.00       0.00            -12.06

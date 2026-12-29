@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Glomerulus review __READER__</title>
+<style>
+body{font:15px system-ui,sans-serif;margin:0;background:#f4f4f2;color:#111}
+main{display:flex;gap:24px;padding:16px;flex-wrap:wrap;justify-content:center}
+canvas{background:#fff;border:1px solid #bbb;cursor:crosshair;width:min(740px,94vw);height:auto}
+.p{width:350px}fieldset{border:1px solid #ccc;background:#fff;margin:0 0 10px;border-radius:6px}legend{font-weight:600}
+label{display:block;padding:3px 0;cursor:pointer}button{font:inherit;padding:7px 12px;margin:2px 4px 2px 0;border:1px solid #888;border-radius:6px;background:#fff;cursor:pointer}
+button.on{background:#1d5fa8;color:#fff}#bar{height:6px;background:#ddd}#bar i{display:block;height:6px;background:#1d5fa8}.s{color:#555;font-size:13px}
+</style><div id="bar"><i></i></div><main><div><canvas id="c" width="923" height="923"></canvas><div class="s">The glomerulus to be read is the one in the centre. Field width 400 µm. Scale bar 50 µm.</div></div>
+<div class="p"><div style="margin-bottom:8px"><b id="no"></b> <span class="s" id="st"></span></div><form id="f"></form>
+<fieldset id="dr"><legend>Outlining</legend><div class="s">Click point by point; close with “Finish”.</div>
+<button type="button" data-d="capsule">Bowman's capsule</button><button type="button" data-d="tuft">Capillary tuft</button><br>
+<button type="button" id="end">Finish</button><button type="button" id="undo">Delete last point</button><button type="button" id="clr">Clear</button></fieldset>
+<button id="prev">← Previous</button><button id="next">Next →</button><br><button id="save">Download result file</button>
+<p class="s">Answers are stored in this browser. Download the file when finished.</p></div></main>
+<script>
+const R="__READER__",PX=__PX__,C=__CASES__,K="glom_reader_"+R,Q=[
+["evaluable","1. Evaluability",[["full","Fully evaluable"],["partial","Partly (artefact present)"],["no","Not evaluable"]]],
+["category","2. Category",[["normal","Unremarkable"],["ischaemic","Ischaemic change / periglomerular fibrosis"],["segmental","Segmental sclerosis"],["global","Global sclerosis"],["other","Other"],["na","Cannot be decided"]]],
+["artefact","3. Main artefact",[["none","None"],["ice","Ice crystal / cleft"],["tear","Tear / fold"],["blur","Blurred / pale stain"]]],
+["confidence","4. Confidence",[["1","Low"],["2","Medium"],["3","High"]]]];
+let A={},n=0,mode=null;try{A=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+const $=i=>document.getElementById(i),cv=$("c"),g=cv.getContext("2d"),im=new Image();
+const a=()=>A[C[n].id]=A[C[n].id]||{t0:Date.now()},keep=()=>{try{localStorage.setItem(K,JSON.stringify(A))}catch(e){}};
+$("f").innerHTML=Q.map(([k,t,o])=>`<fieldset><legend>${t}</legend>${o.map(([v,l])=>`<label><input type=radio name=${k} value=${v}> ${l}</label>`).join("")}</fieldset>`).join("");
+const full=c=>{const x=A[c.id];return x&&Q.every(q=>x[q[0]])&&(!c.draw||x.evaluable=="no"||(x.capsule_done&&x.tuft_done))};
+function draw(){g.drawImage(im,0,0,923,923);g.fillStyle="#000";g.fillRect(20,900,50/PX*1.5,5);const x=a();
+for(const [k,c] of [["capsule","#ffd400"],["tuft","#00e5ff"]]){const p=x[k]||[];if(!p.length)continue;g.strokeStyle=g.fillStyle=c;g.lineWidth=2;g.beginPath();p.forEach((q,i)=>i?g.lineTo(q[0]/PX*1.5,q[1]/PX*1.5):g.moveTo(q[0]/PX*1.5,q[1]/PX*1.5));if(x[k+"_done"])g.closePath();g.stroke();if(!x[k+"_done"])p.forEach(q=>g.fillRect(q[0]/PX*1.5-2,q[1]/PX*1.5-2,5,5))}
+document.querySelectorAll("[data-d]").forEach(b=>b.classList.toggle("on",b.dataset.d==mode));
+const d=C.filter(full).length;$("st").textContent=`completed ${d}/${C.length}`+(full(C[n])?" ✓":"");$("bar").firstChild.style.width=100*d/C.length+"%";keep()}
+function show(){mode=null;$("no").textContent=C[n].id;$("dr").hidden=!C[n].draw;const x=a();Q.forEach(q=>document.getElementsByName(q[0]).forEach(r=>r.checked=x[q[0]]==r.value));im.onload=draw;im.src="data:image/jpeg;base64,"+C[n].img}
+$("f").onchange=e=>{const x=a();x[e.target.name]=e.target.value;x.t1=Date.now();draw()};
+document.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>{mode=b.dataset.d;const x=a();if(x[mode+"_done"]){x[mode]=[];x[mode+"_done"]=false}draw()});
+cv.onclick=e=>{if(!mode||!C[n].draw)return;const r=cv.getBoundingClientRect(),s=923/r.width,x=a();(x[mode]=x[mode]||[]).push([(e.clientX-r.left)*s/1.5*PX,(e.clientY-r.top)*s/1.5*PX].map(v=>+v.toFixed(1)));draw()};
+$("end").onclick=()=>{const x=a();if(mode&&(x[mode]||[]).length>4){x[mode+"_done"]=true;mode=null}draw()};
+$("undo").onclick=()=>{if(mode)(a()[mode]||[]).pop();draw()};$("clr").onclick=()=>{if(mode){a()[mode]=[];a()[mode+"_done"]=false}draw()};
+$("prev").onclick=()=>{n=Math.max(0,n-1);show()};$("next").onclick=()=>{n=Math.min(C.length-1,n+1);show()};
+$("save").onclick=()=>{const m=C.length-C.filter(full).length;if(m)$("st").textContent=`${m} cases incomplete; file downloaded anyway`;const l=document.createElement("a");l.href=URL.createObjectURL(new Blob([JSON.stringify({reader:R,answers:A})],{type:"application/json"}));l.download=`answers_${R}.json`;l.click()};
+n=Math.max(0,C.findIndex(c=>!full(c)));show();
+</script></html>

@@ -1,0 +1,16 @@
+analysis,metric,n,n_neg,effect,lo,hi,p
+all paired donors,mean,8,7,-10.98322,-15.50726,-6.216944,0.015625
+all paired donors,median,8,8,-10.61274,-14.14925,-6.930543,0.0078125
+all paired donors,mgv,8,7,-16.01382,-22.33433,-9.178939,0.015625
+all paired donors,density,8,1,22.14599,7.820656,38.37463,0.015625
+all paired donors,area_fraction,8,2,8.730431,-2.417077,21.15139,0.140625
+without 67548,mean,7,7,-12.48405,-15.89043,-8.939708,0.015625
+without 67548,median,7,7,-11.70051,-14.6192,-8.682041,0.015625
+without 67548,mgv,7,7,-18.12886,-22.86204,-13.10525,0.015625
+without 67548,density,7,0,26.18283,12.20745,41.89883,0.015625
+without 67548,area_fraction,7,1,10.43011,-2.21314,24.70805,0.125
+discovery sections only,mean,7,6,-8.133307,-20.72805,6.462485,0.21875
+discovery sections only,median,7,6,-7.148515,-18.60711,5.923241,0.234375
+discovery sections only,mgv,7,6,-11.94843,-29.42037,9.848694,0.21875
+discovery sections only,density,7,1,18.78102,-9.802919,56.42336,0.1875
+discovery sections only,area_fraction,7,2,9.120194,-9.291307,31.26875,0.3125

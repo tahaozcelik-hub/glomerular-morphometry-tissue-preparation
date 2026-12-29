@@ -1,0 +1,13 @@
+frozen recall       n=13 one donor 0.942 (worst 0.69/1.00)  colour 0.889 (worst 0.53/1.00)  diff +0.053 P=0.001
+frozen precision    n=13 one donor 0.899 (worst 0.84/0.96)  colour 0.923 (worst 0.88/0.96)  diff -0.023 P=0.005
+frozen f1           n=13 one donor 0.917 (worst 0.77/0.96)  colour 0.901 (worst 0.66/0.97)  diff +0.017 P=0.189
+frozen count_error  n=13 one donor 9.622 (worst 1.55/21.52)  colour 8.803 (worst 0.00/41.14)  diff +0.819 P=0.731
+frozen area_error   n=13 one donor 4.661 (worst 0.78/11.73)  colour 6.321 (worst 0.74/25.30)  diff -1.660 P=0.194
+FFPE   recall       n=11 one donor 0.989 (worst 0.98/1.00)  colour 0.985 (worst 0.97/1.00)  diff +0.004 P=0.070
+FFPE   precision    n=11 one donor 0.926 (worst 0.86/0.97)  colour 0.942 (worst 0.91/0.98)  diff -0.016 P=0.015
+FFPE   f1           n=11 one donor 0.956 (worst 0.92/0.98)  colour 0.963 (worst 0.95/0.99)  diff -0.007 P=0.012
+FFPE   count_error  n=11 one donor 6.977 (worst 2.79/15.62)  colour 4.617 (worst 1.83/9.41)  diff +2.360 P=0.021
+FFPE   area_error   n=11 one donor 2.566 (worst 0.36/7.10)  colour 1.812 (worst 0.62/3.23)  diff +0.754 P=0.154
+density effect error 3.8 vs 8.4 points, P=0.016 {'66999': -3.7, '67026': -2.4, '67112': -6.6, '67347': -12.3, '67548': -9.0, '68304': -2.2, '68555': -2.3, 'VAN0034': 1.5}
+area effect error 3.4 vs 4.8 points, P=0.234 {'66999': -0.2, '67026': 0.7, '67112': 1.9, '67347': -4.5, '67548': -6.5, '68304': -0.4, '68555': -2.1, 'VAN0034': -0.1}
+mgv effect error 5.1 vs 7.2 points, P=0.234 {'66999': -0.3, '67026': 1.1, '67112': 2.9, '67347': -6.7, '67548': -9.8, '68304': -0.6, '68555': -3.2, 'VAN0034': -0.2}

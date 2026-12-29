@@ -1,0 +1,6 @@
+FFPE 3914 straight cut 0.005  solidity < 0.9: 0.085  < 0.95: 0.176
+frozen 3238 straight cut 0.004  solidity < 0.9: 0.094  < 0.95: 0.223
+{'analysis': 'all', 'n': 59, 'smaller': 52, 'effect': np.float64(-15.884494688424558), 'lo': np.float64(-20.0418132854534), 'hi': np.float64(-11.51102189096463), 'median': np.float64(-14.612577076508536), 'sd': np.float64(0.19450042022214156), 'p': np.float64(9.99990000099999e-06)}
+{'analysis': 'no straight cut', 'n': 59, 'smaller': 52, 'effect': np.float64(-15.97240600736633), 'lo': np.float64(-20.132128520045008), 'hi': np.float64(-11.596034533574066), 'median': np.float64(-14.612577076508536), 'sd': np.float64(0.194824656634135), 'p': np.float64(9.99990000099999e-06)}
+{'analysis': 'solidity >= 0.90, no cut', 'n': 54, 'smaller': 52, 'effect': np.float64(-20.14316800381701), 'lo': np.float64(-24.120213306888616), 'hi': np.float64(-15.95767602433798), 'median': np.float64(-17.899374450401957), 'sd': np.float64(0.18716092033870627), 'p': np.float64(9.99990000099999e-06)}
+{'analysis': 'solidity >= 0.95, no cut', 'n': 51, 'smaller': 49, 'effect': np.float64(-20.64165885441591), 'lo': np.float64(-24.872686293189627), 'hi': np.float64(-16.172347996411755), 'median': np.float64(-18.162995010565126), 'sd': np.float64(0.19480350750559805), 'p': np.float64(9.99990000099999e-06)}

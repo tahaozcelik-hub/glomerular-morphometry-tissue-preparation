@@ -57,4 +57,30 @@ python fm/probe.py results/pred_glomerulus_morphometry.csv $W/emb/pred _raw $MOD
 python fm/probe.py results/pred_glomerulus_morphometry.csv $W/emb/prednorm _reinhard $MODELS_FM
 python fm/probe.py results/pred_glomerulus_morphometry.csv $W/emb/predjpeg _jpeg phikon lunit
 python fm/mitigation.py results/pred_glomerulus_morphometry.csv $W/emb/pred $MODELS_FM
-python review/review_stats.py
+
+# comparison on all 30 annotated sections, correction of the FFPE-trained model, reading by histologists, TCGA
+cd preparation_shift
+python get_zenodo.py
+python prep.py
+python patches.py
+python ruler.py
+python paired.py
+python correction.py
+python eval_existing.py
+python bias.py
+python fewshot.py 0 1 base adabn reinhard strong ft ft_noreplay strong_ft
+python rescore.py
+python fewshot_stats.py 1
+python effect_recovery.py 1
+python compare_solutions.py
+python cohort.py                # replaces cohort_*.csv
+python blind_sample.py          # writes the forms and the key to WORK_DIR/review
+# python blind_consensus.py     # needs the saved answers, WORK_DIR/review/answers_B.json
+python he_eval.py mixed         # needs the regions of Zenodo 4299694 in WORK_DIR/he_roi
+python tcga_get.py              # pilot of 40 patients
+python tcga_infer.py mixed
+python tcga_embed.py
+python tcga_scan.py             # the other 520 patients (about 15 h); slides are read by HTTP range and not stored
+python tcga_analysis.py
+python tcga_sensitivity.py
+python tcga_shape.py
